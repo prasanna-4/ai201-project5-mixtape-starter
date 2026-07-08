@@ -255,3 +255,4 @@ e1dfe24 fix: return every playlist song instead of dropping the last one
 ```
 
 *(Screenshot of `git log --oneline` to be attached here.)*
+![alt text](image.png)
